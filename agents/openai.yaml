@@ -1,0 +1,4 @@
+interface:
+  display_name: "Art Deco Vintage Style Travel Poster"
+  short_description: "Vintage posters with custom size, photo inclusion, and text"
+  default_prompt: "Use $art-deco-vintage-style-travel-poster to create a poster from the uploaded photo. Default to a 2:3 portrait layout with the original photo included. Generate short English copy automatically unless I provide text."
